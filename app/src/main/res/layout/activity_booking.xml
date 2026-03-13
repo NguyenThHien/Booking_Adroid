@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/txtRoomInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Đặt phòng: Phòng 101 - P101"
+            android:textColor="#111111"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtPhone"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:hint="Số điện thoại khách hàng"
+            android:inputType="phone"
+            android:padding="14dp"
+            android:textSize="16sp"
+            android:background="@android:drawable/edit_text" />
+
+        <Button
+            android:id="@+id/btnFindCustomer"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:text="Tìm khách hàng"
+            android:textAllCaps="false"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/edtCustomerName"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="14dp"
+            android:hint="Họ tên khách hàng"
+            android:padding="14dp"
+            android:textSize="16sp"
+            android:background="@android:drawable/edit_text" />
+
+        <EditText
+            android:id="@+id/edtCccd"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:hint="CCCD"
+            android:padding="14dp"
+            android:textSize="16sp"
+            android:background="@android:drawable/edit_text" />
+
+        <EditText
+            android:id="@+id/edtBookingDate"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:hint="Ngày đặt (yyyy-mm-dd)"
+            android:padding="14dp"
+            android:textSize="16sp"
+            android:background="@android:drawable/edit_text" />
+
+        <EditText
+            android:id="@+id/edtCheckInDate"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:hint="Ngày vào (yyyy-mm-dd)"
+            android:padding="14dp"
+            android:textSize="16sp"
+            android:background="@android:drawable/edit_text" />
+
+        <EditText
+            android:id="@+id/edtCheckOutDate"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:hint="Ngày ra (yyyy-mm-dd)"
+            android:padding="14dp"
+            android:textSize="16sp"
+            android:background="@android:drawable/edit_text" />
+
+        <Button
+            android:id="@+id/btnConfirmBooking"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:text="Xác nhận đặt phòng"
+            android:textAllCaps="false"
+            android:textSize="17sp" />
+    </LinearLayout>
+</ScrollView>
